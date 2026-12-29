@@ -29,6 +29,11 @@ Because the app uses JavaScript modules, serve it through a local web server:
 6. Deploy. Vercel will provide a public URL.
 7. Test Home, Shop, product details, cart persistence and the demo checkout on the deployed URL.
 
+## Deploy to GitHub Pages
+- The `main` branch is configured to publish this static storefront through GitHub Actions.
+- After the first successful **Deploy to GitHub Pages** workflow run, visit `https://kanagavel19.github.io/e_store/`.
+- The workflow can also be started manually from the repository's **Actions** tab.
+
 ## Deploy to Netlify
 1. Sign in to Netlify and choose **Add new site → Import an existing project**.
 2. Connect GitHub and select `e-store`.
